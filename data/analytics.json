@@ -1,19 +1,19 @@
 {
-  "refreshedAt": "2026-11-28T15:41:29.115Z",
+  "refreshedAt": "2026-11-29T15:42:37.720Z",
   "profile": {
-    "publicRepositories": 5,
+    "publicRepositories": 6,
     "stars": 0,
     "followers": 0,
     "following": 0,
-    "contributionCalendarTotal": 44,
+    "contributionCalendarTotal": 64,
     "authoredPublicPullRequests": 0,
     "authoredPublicIssues": 0
   },
   "languages": {
-    "HTML": 399057,
-    "JavaScript": 126048,
-    "TypeScript": 281386,
-    "CSS": 126704,
+    "JavaScript": 328379,
+    "CSS": 181197,
+    "HTML": 420725,
+    "TypeScript": 293199,
     "Python": 218998,
     "Batchfile": 5501,
     "Shell": 4001
