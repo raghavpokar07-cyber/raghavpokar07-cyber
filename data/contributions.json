@@ -1,7 +1,7 @@
 {
   "year": 2026,
   "contributionCalendarTotal": 72,
-  "refreshedAt": "2026-12-25T14:03:14.806Z",
+  "refreshedAt": "2026-12-26T13:27:42.910Z",
   "days": [
     {
       "date": "2026-01-01",
@@ -1437,6 +1437,10 @@
     },
     {
       "date": "2026-12-25",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-26",
       "contributionCount": 0
     }
   ]
