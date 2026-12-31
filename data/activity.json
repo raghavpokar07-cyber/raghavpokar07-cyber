@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-30T14:32:24.939Z",
+  "refreshedAt": "2026-12-31T14:44:11.986Z",
   "source": "GitHub public Events API",
   "events": [
     {
@@ -7,16 +7,8 @@
       "repository": "raghavpokar07-cyber/resume",
       "summary": "Pushed updates",
       "createdAt": "2026-12-09T13:47:44Z",
-      "relativeTime": "21d ago",
-      "refreshedAt": "2026-12-30T14:32:24.939Z"
-    },
-    {
-      "type": "PushEvent",
-      "repository": "raghavpokar07-cyber/HackConnect",
-      "summary": "Pushed updates",
-      "createdAt": "2026-11-29T01:27:54Z",
-      "relativeTime": "31d ago",
-      "refreshedAt": "2026-12-30T14:32:24.939Z"
+      "relativeTime": "22d ago",
+      "refreshedAt": "2026-12-31T14:44:11.986Z"
     }
   ]
 }
