@@ -1,10 +1,14 @@
 {
   "year": 2027,
   "contributionCalendarTotal": 0,
-  "refreshedAt": "2027-01-01T15:09:57.566Z",
+  "refreshedAt": "2027-01-02T13:54:46.910Z",
   "days": [
     {
       "date": "2027-01-01",
+      "contributionCount": 0
+    },
+    {
+      "date": "2027-01-02",
       "contributionCount": 0
     }
   ]
